@@ -2,8 +2,9 @@
 
 A modern, responsive (mobile-friendly) shoe e-commerce platform developed using React. It features a dynamic structure where users can search for products, view details, add to favorites, and manage their shopping cart.
 
-## WEBSITE PREVIEW
-[PREVIEW](https://ysfemre.github.io/ShoeMall-ReactJs/)
+## 🌐 Live Demo
+
+**[ysfemre.github.io/ShoeMall-ReactJs](https://ysfemre.github.io/ShoeMall-ReactJs/)**
 
 ## 📸 Screenshots
 
@@ -47,12 +48,12 @@ Follow these steps to run the project locally:
 
 1.  Clone the repository:
     ```bash
-    git clone [https://github.com/Ysfemre/ShoeMall-ReactJs.git](https://github.com/Ysfemre/ShoeMall-ReactJs.git)
+    git clone https://github.com/Ysfemre/ShoeMall-ReactJs.git
     ```
 
 2.  Navigate to the project directory:
     ```bash
-    cd shoemall
+    cd ShoeMall-ReactJs
     ```
 
 3.  Install dependencies:
@@ -64,6 +65,10 @@ Follow these steps to run the project locally:
     ```bash
     npm run dev
     ```
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
 
 ---
 👨‍💻 **Developer:** Yusuf Emre Çelik
